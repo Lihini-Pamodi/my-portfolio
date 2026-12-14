@@ -1044,3 +1044,112 @@ body {
 }
 
 
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Tablets and smaller laptops */
+@media screen and (max-width: 1000px) {
+
+    /* PROFILE */
+    #profile {
+        padding: 30px 25px;
+    }
+
+    #profile .sum-des {
+        height: auto;
+        max-width: 100%;
+    }
+
+    /* EXPERIENCE */
+    #experience {
+        padding: 30px 25px;
+    }
+
+    #experience .exp-card {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    /* PROJECTS */
+    #projects {
+        padding: 30px 25px;
+    }
+
+    #projects .proj-grid {
+        width: 100%;
+    }
+
+    #projects .proj-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    /* CREDENTIALS */
+    #capabilities {
+        padding: 30px 25px;
+    }
+
+    #capabilities .cap-grid {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile screens */
+@media screen and (max-width: 600px) {
+
+    /* GENERAL */
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* PROFILE */
+    #profile {
+        padding: 25px 15px;
+    }
+
+    #profile .sum-des {
+        width: 100%;
+        height: auto;
+    }
+
+    /* EXPERIENCE */
+    #experience {
+        padding: 25px 15px;
+    }
+
+    #experience .exp-card {
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* PROJECTS */
+    #projects {
+        padding: 25px 15px;
+    }
+
+    #projects .proj-card {
+        flex: 1 1 100%;
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* CREDENTIALS */
+    #capabilities {
+        padding: 25px 15px;
+    }
+
+    #capabilities .cap-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+
+
